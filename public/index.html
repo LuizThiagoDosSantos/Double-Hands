@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Double Hand</title>
+    <link rel="icon" href="favicon.ico" type="image/x - icon">
+    <!-- Google fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Main styles -->
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo"><img src="Logo.png"></a>
+            <h1 class="company-name">Double Hands</h1>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#about">About Us</a></li>
+                <li><a href="/games.html"">Experiences</a></li>
+                <li><a href=" /contact.html" class="Contact-Button">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <div></div>
+                <div></div>
+                <div></div>
+            </div>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>We bring your game to life!</h1>
+            <p>Acquisition, Marketing, and Development</p>
+            <div class="hero-buttons">
+                <a href="#about" class="secondary-btn">Learn More</a>
+                <a href="/contact.html" class="primary-btn">Get Started</a>
+            </div>
+
+            <!-- Stats -->
+            <div class="hero-stats">
+                <div class="stat">
+                    <div id="total-ccu">1,245</div>
+                    <div class="stat-label">Active Players</div>
+                </div>
+                <div class="stat">
+                    <div id="total-visits">3,876</div>
+                    <div class="stat-label">Play Sessions</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="section">
+        <div class="left-column">
+            <h2>We deliver unparalled <br> growth, engagement, and <br> success.</h2>
+            <p>
+                Within just the last few years Double Hands has expanded exponentially with zero capital <br>
+                funding. With over ~90 games, 2.9B Visits, and consistent 40k+ concurrent users <br>
+                daily, Double Hands has quickly risen to the top #50 developers on the Roblox platform <br>
+                with no plans of stopping anytime soon
+            </p>
+            <div class="buttons">
+                <a href="/contact.html" class="Contact-Button">Contact</a>
+                <a href="/games.html" class="about-experiences" style="text-decoration: none; color: white; background: linear-gradient(135deg, #0066ff, #9900ff);">Experiences</a>
+            </div>
+        </div>
+
+        <div class="stats-grid">
+            <div class="amount-of-games">
+                <h3>~90</h3>
+                <p>We've acquired 88 games and we are <br> actively looking for more. Be part of <br> Double Hands
+                    today. <a href="/contact.html"><b>Learn More ></b></a></p>
+            </div>
+            <div class="visits-count">
+                <h3>2.9B+</h3>
+                <p>With over 2.9B visits across our entire <br>protfolio, we know exactly how to expand any game. <a
+                        href="/contact.html"><b>Learn More ></b></a></p>
+            </div>
+            <div class="concurrent-users">
+                <h3>~19,000</h3>
+                <p>Our acquired games have reached a <br> total of 18,801 concurrent players. Join <br> us today. <a
+                        href="/contact.html"><b>Learn More > </b></a></p>
+            </div>
+            <div class="community-size">
+                <h3>11.1M+</h3>
+                <p>Our community boasts 11.1M active <br> members, a true testament to our <br> incredible growth <a
+                        href="/contact.html"><b>Learn More ></b></a></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Game Acc -->
+    <section class="game-acquisition">
+        <h4>Game Acquisition</h4>
+        <p>Ready to unlock the full potential of your roblox creation? We <br> offer a seamless exit strategy for
+            game developers.</p>
+        <div class="facts-grid">
+            <div class="fact-box">
+                <img src="">
+                <h2>Full Game Acquisition</h2>
+                <p>We purchase your Roblox game <br> outright, offering a competittive upfront <br> payment.</p>
+            </div>
+            <div class="fact-box">
+                <img src="">
+                <h2>Expert Development & Marketing</h2>
+                <p>Our experienced team takes over <br> development, marketing, and ongoing <br> optimization.</p>
+            </div>
+            <div class="fact-box">
+                <img src="">
+                <h2>Revenue Sharing</h2>
+                <p>Benefit from continued revenue <br> through a transparent revenue-sharing <br> model.</p>
+            </div>
+            <div class="fact-box">
+                <img src="">
+                <h2>Hassle-Free Transition</h2>
+                <p>We handle everything from the sale to <br> future management, so you can focus <br> on your next idea
+                </p>
+            </div>
+        </div>
+    </section>
+    <h2 style="font-size: 32px;" id="portfolio-label">Featured Work</h2>
+    <!-- Portfolio / Work -->
+    <section id="portfolio" class="section">
+        <div id="projects-grid">
+            <!-- grid items will go here -->
+        </div>
+    </section>
+    <a href="/games.html" class="view-all-btn">View all games</a>
+
+    <script type="module" src="featuredGames.js"></script>
+    <!-- <script type="module" src="projectloader.js"></script> -->
+
+    <div class="extra">
+        <img src="Logo.png">
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#portfolio">Experiences</a></li>
+            <li><a href="/contact.html">Contact</a></li>
+        </ul>
+        <!-- <div class="line-above-footer"></div> -->
+    </div>
+    <footer>
+        <p>&copy; 2026 Double Hands. All Rights Reserved.</p>
+    </footer>
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const sections = document.querySelectorAll(".scroll-animate");
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add("active");
+                    }
+                });
+            }, {
+                threshold: 0.2  // 20% of section visible triggers animation
+            });
+
+            sections.forEach(section => {
+                observer.observe(section);
+            });
+        });
+    </script>
+</body>
+
+</html>
